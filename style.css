@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #ffdde1, #ee9ca7);
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  color: white;
+  z-index: 10;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s ease;
+}
+
+#yesBtn {
+  background: #ff4b5c;
+  color: white;
+}
+
+#noBtn {
+  background: #333;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* Emoji animasi */
+.emoji {
+  position: fixed;
+  font-size: 2rem;
+  animation: floatDown 3s linear forwards;
+}
+
+@keyframes floatDown {
+  to {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+/* Confetti */
+.confetti {
+  position: fixed;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  background: hsl(calc(360 * var(--hue)), 100%, 50%);
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(720deg);
+  }
+}
+
+/* Happy message */
+#happyMessage {
+  font-size: 1.5rem;
+  color: white;  /* ✅ Sekarang PUTIH */
+  margin-top: 20px;
+  line-height: 1.6;
+  animation: popUp 1s ease forwards;
+}
+
+@keyframes popUp {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
